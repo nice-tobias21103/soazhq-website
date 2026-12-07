@@ -173,3 +173,4 @@ main { flex: 1; }
 /* Logo-Farben (siehe src/components/Logo.astro) */
 .logo-bg { fill: var(--accent); }
 .logo-line { fill: none; stroke: var(--on-accent); stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+.logo-fill { fill: var(--on-accent); }
