@@ -1,10 +1,13 @@
 ---
-// Logo.astro – das SOAZ-HQ-Zeichen (Briefumschlag mit Dach-Klappe) als Inline-SVG.
-// Farben kommen per CSS-Klasse aus global.css, damit sie dem Hell/Dunkel-Modus folgen.
+// Logo.astro – das SOAZ-HQ-Zeichen (Haus mit drei Fenstern = das „HQ“ der drei Freunde) als
+// Inline-SVG. Gleiches Bild wie public/favicon.svg. Farben kommen per CSS-Klasse aus
+// global.css, damit sie dem Hell/Dunkel-Modus folgen.
 ---
 <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
   <rect class="logo-bg" width="64" height="64" rx="14"></rect>
-  <path class="logo-line" d="M14 30 L32 15 L50 30"></path>
-  <rect class="logo-line" x="17" y="30" width="30" height="19" rx="2"></rect>
-  <path class="logo-line" d="M17 31 L32 42 L47 31"></path>
+  <path class="logo-line" d="M13 31 L32 15 L51 31"></path>
+  <path class="logo-line" d="M18 29 V49 H46 V29"></path>
+  <rect class="logo-fill" x="22" y="34" width="5" height="6" rx="1"></rect>
+  <rect class="logo-fill" x="29.5" y="34" width="5" height="6" rx="1"></rect>
+  <rect class="logo-fill" x="37" y="34" width="5" height="6" rx="1"></rect>
 </svg>
